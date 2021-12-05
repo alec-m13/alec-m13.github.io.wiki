@@ -27,3 +27,5 @@ Next up is some navigation. I want to have buttons up top which go home and whic
 It turns out Jekyll's magic `{{ page.previous }}` and `{{ page.next }}` don't have category-specific counterparts. Instead there is a post [here](https://talk.jekyllrb.com/t/how-to-link-to-next-and-previous-posts-for-same-blog-category/629/2) with a simple loop process, written directly in Liquid in-place, which sifts through all the other posts and finds the previous and next ones. I used it and it works great! Now to just style those links and then navigation will be done.
 
 I don't know if I will ever be able to just use flexbox without looking up how, but here's how I was able to do it: `display: flex; text-align: center` on the container div and `flex: 1` on its children. Perfect.
+
+Now I'm going to try building a home page for each language. This could be done fancy with the `categories.yml` file but I think not. The various languages are going to be different enough that I'd rather just write a markdown landing page for each one. I'll write a piece in the `_includes` folder which can iterate over the posts and offer a link to each one, though. That should be good enough.
