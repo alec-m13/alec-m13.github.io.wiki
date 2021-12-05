@@ -23,3 +23,5 @@ I can hook this custom object into the template with the Liquid one-liner
 The structure here looks pretty self-explanatory. To get the description from the `yml` file I just use `{{ category.description }}`. It works great.
 
 Next up is some navigation. I want to have buttons up top which go home and which go to the previous and next posts. To do that I have to make a second post, but I found [this blog](https://david.elbe.me/jekyll/2015/06/20/how-to-link-to-next-and-previous-post-with-jekyll.html) which says to try `{{ page.previous }}` and `{{ page.next }}` to get data to those. I'll give it a try and see how it goes.
+
+It turns out Jekyll's magic `{{ page.previous }}` and `{{ page.next }}` don't have category-specific counterparts. Instead there is a post [here](https://talk.jekyllrb.com/t/how-to-link-to-next-and-previous-posts-for-same-blog-category/629/2) with a simple loop process, written directly in Liquid in-place, which sifts through all the other posts and finds the previous and next ones. I used it and it works great! Now to just style those links and then navigation will be done.
